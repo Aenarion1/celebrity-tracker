@@ -1,0 +1,100 @@
+{
+  "schema_version": 2,
+  "batch_id": null,
+  "generated_at": null,
+  "records": [
+    {
+      "id": null,
+      "platform_content_id": null,
+      "source_name": null,
+      "source_url": null,
+      "published_at": null,
+      "fetched_at": null,
+      "title": null,
+      "body_or_excerpt": null,
+      "image_urls": []
+    }
+  ],
+  "subjects": [
+    {
+      "id": null,
+      "type": null,
+      "name": null,
+      "disambiguation": null,
+      "source_record_ids": [],
+      "aliases": [
+        {
+          "name": null,
+          "kind": null,
+          "source_record_ids": []
+        }
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "id": null,
+      "name": null,
+      "original_name": null,
+      "region_name": null,
+      "country_code": null,
+      "time_zone": null,
+      "coordinates": null,
+      "boundary": {
+        "geometry": null,
+        "scope": null,
+        "source_name": null,
+        "source_url": null
+      }
+    }
+  ],
+  "venues": [
+    {
+      "id": null,
+      "city_id": null,
+      "name": null,
+      "address": null,
+      "coordinates": null,
+      "source_record_ids": []
+    }
+  ],
+  "events": [
+    {
+      "id": null,
+      "title": null,
+      "type": null,
+      "city_id": null,
+      "venue_id": null,
+      "schedule": {
+        "local_date": null,
+        "local_time": null,
+        "utc_offset": null,
+        "end_at": null
+      },
+      "status": null,
+      "subject_ids": [],
+      "summary": null,
+      "source_record_ids": [],
+      "image": {
+        "url": null,
+        "kind": null,
+        "rights": null,
+        "source_record_id": null
+      },
+      "previous_schedule": {
+        "local_date": null,
+        "local_time": null,
+        "utc_offset": null,
+        "end_at": null
+      },
+      "change_note": null
+    }
+  ],
+  "quarantine": [
+    {
+      "source_record_ids": [],
+      "candidate": null,
+      "reason": null
+    }
+  ]
+}
